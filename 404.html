@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="description" content="页面未找到。返回每日前沿摘要首页，或从五期归档中选择一份日报。">
+  <meta name="theme-color" content="#0f6b66">
+  <title>页面未找到 · 每日前沿摘要</title>
+  <style>
+    :root {
+      color: #172027;
+      background: #ece1d2;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      display: grid;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px 16px;
+      place-items: center;
+      background:
+        radial-gradient(circle at 10% 0%, rgba(15,107,102,0.11), transparent 24%),
+        linear-gradient(180deg, #e8dcc8 0%, #f3ebde 40%, #ece2d4 100%);
+    }
+    .page {
+      width: min(100%, 720px);
+    }
+    .card {
+      padding: clamp(28px, 7vw, 54px);
+      border: 1px solid rgba(23, 32, 39, 0.1);
+      border-radius: 30px;
+      background: rgba(252, 248, 241, 0.94);
+      box-shadow: 0 28px 76px rgba(23, 32, 39, 0.08);
+    }
+    .eyebrow {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      color: #0c4d48;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: currentColor;
+    }
+    h1 {
+      margin: 20px 0 12px;
+      font-size: clamp(32px, 8vw, 56px);
+      line-height: 1.08;
+      letter-spacing: -0.04em;
+    }
+    p {
+      margin: 0;
+      color: #596269;
+      font-size: 17px;
+      line-height: 1.9;
+    }
+    .actions {
+      margin-top: 24px;
+    }
+    a {
+      color: #0c4d48;
+      font-weight: 700;
+    }
+    .button {
+      display: inline-flex;
+      padding: 11px 18px;
+      border-radius: 999px;
+      background: #0f6b66;
+      color: #f8f2e6;
+      text-decoration: none;
+    }
+    .archive {
+      margin-top: 38px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(23, 32, 39, 0.1);
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+    }
+    ul {
+      display: grid;
+      gap: 8px;
+      margin: 0;
+      padding-left: 20px;
+    }
+    li {
+      color: #596269;
+      line-height: 1.7;
+    }
+    :where(a, button, [tabindex]):focus-visible {
+      outline: 3px solid #0f6b66;
+      outline-offset: 3px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="card">
+      <div class="eyebrow">404 · Daily Frontier Brief</div>
+      <h1>这页暂时找不到</h1>
+      <p>你要访问的日报页面不存在，或链接已经变更。</p>
+      <p class="actions"><a class="button" href="index.html">回到首页</a></p>
+      <nav class="archive" aria-label="五期归档">
+        <h2>五期归档</h2>
+        <ul>
+          <li><a href="2026-04-24.html">每日前沿摘要 2026-04-24</a></li>
+          <li><a href="2026-04-23.html">每日前沿摘要 2026-04-23</a></li>
+          <li><a href="2026-04-22.html">每日前沿摘要 2026-04-22</a></li>
+          <li><a href="2026-04-21.html">每日前沿摘要 2026-04-21</a></li>
+          <li><a href="2026-04-20.html">每日前沿摘要 2026-04-20</a></li>
+        </ul>
+      </nav>
+    </div>
+  </main>
+</body>
+</html>

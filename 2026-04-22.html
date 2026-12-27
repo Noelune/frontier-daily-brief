@@ -3,31 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="description" content="每日前沿摘要聚焦极端光场、乏燃料循环、通用视觉接口、甲烷转化，以及盐碱土修复、固态电池和钙钛矿稳定性等研究进展。">
+  <meta name="theme-color" content="#0f6d66">
+  <link rel="canonical" href="2026-04-22.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="每日前沿摘要 2026-04-22">
+  <meta property="og:description" content="每日前沿摘要聚焦极端光场、乏燃料循环、通用视觉接口、甲烷转化，以及盐碱土修复、固态电池和钙钛矿稳定性等研究进展。">
+  <meta property="og:url" content="2026-04-22.html">
   <title>每日前沿摘要 2026-04-22</title>
   <style>
     @font-face {
       font-family: "Brief Sans";
-      src:
-        url("./fonts/noto-sans-sc-700.woff2") format("woff2"),
-        url("./fonts/noto-sans-sc-700.woff") format("woff");
+      src: url("./fonts/noto-sans-sc-700.woff2") format("woff2");
       font-weight: 700;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
       font-family: "Brief Serif";
-      src:
-        url("./fonts/noto-serif-sc-400.woff2") format("woff2"),
-        url("./fonts/noto-serif-sc-400.woff") format("woff");
+      src: url("./fonts/noto-serif-sc-400.woff2") format("woff2");
       font-weight: 400;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
       font-family: "Brief Serif";
-      src:
-        url("./fonts/noto-serif-sc-600.woff2") format("woff2"),
-        url("./fonts/noto-serif-sc-600.woff") format("woff");
+      src: url("./fonts/noto-serif-sc-600.woff2") format("woff2");
       font-weight: 600;
       font-style: normal;
       font-display: swap;
@@ -49,6 +51,29 @@
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+    .skip-link {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      z-index: 100;
+      transform: translateY(-200%);
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-ui);
+      font-weight: 600;
+    }
+    .skip-link:focus-visible {
+      transform: translateY(0);
+    }
     body {
       margin: 0;
       color: var(--ink);
@@ -385,6 +410,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">跳转到主要内容</a>
   <div class="page">
     <header class="hero">
       <div class="eyebrow">Daily Frontier Brief</div>
@@ -397,7 +423,7 @@
       <a href="#板块一-科技前沿爆炸性事件">板块一：科技前沿爆炸性事件</a><a href="#板块二-环境科学考研学术助力">板块二：环境科学考研学术助力</a><a href="#memory">最值得记住的3点</a><a href="#advice">学习路径建议</a>
     </nav>
 
-    <main class="sheet">
+    <main class="sheet" id="main-content" tabindex="-1">
       <section class="section" id="overview">
         <header class="section-head">
           <div class="chapter-kicker">Overview</div>
@@ -411,7 +437,7 @@
       <div class="chapter-kicker">Section</div>
       <h2>板块一：科技前沿爆炸性事件</h2>
     </header>
-    <div class="chapter-stories"><article class="story" id="story-1">
+    <div class="chapter-stories"><article class="story" id="tech-story-1">
     <div class="story-topline">
       <span class="story-index">01</span>
       <span class="story-rule"></span>
@@ -441,12 +467,12 @@
         <div class="field-label">对一名环境科学大一、未来想跨考材料方向的学生，这条消息的价值在于训练你形成正确的前沿阅读框架</div>
         <div class="field-content"><p>真正高水平成果，从来不是一个孤零零的性能数字，而是“物理机制、装置条件、诊断方法、可扩展性”四件事一起成立。以后你读电池、催化、膜材料论文，也要用同样的结构去拆。</p></div>
       </section>
-<section class="field ">
-        <div class="field-label">[Nature原文](https</div>
-        <div class="field-content"><p>//www.nature.com/articles/s41586-026-10400-2)</p></div>
+<section class="field field-source">
+        <div class="field-label">来源</div>
+        <div class="field-content"><p><a href="https://www.nature.com/articles/s41586-026-10400-2" target="_blank" rel="noopener noreferrer">Nature原文</a></p></div>
       </section></div>
   </article>
-<article class="story" id="story-2">
+<article class="story" id="tech-story-2">
     <div class="story-topline">
       <span class="story-index">02</span>
       <span class="story-rule"></span>
@@ -476,12 +502,12 @@
         <div class="field-label">这条信息非常适合你建立“环境问题不只在末端治理”的视角。未来你若转向材料方向，核燃料循环会让你看到材料与环境真正深度交叉的地方</div>
         <div class="field-content"><p>锕系元素分离、耐腐蚀材料、固化基材、辐照损伤、长期风险评估，这些都不是环保和材料各做一半，而是从一开始就缠在一起。</p></div>
       </section>
-<section class="field ">
-        <div class="field-label">[美国能源部官方发布](https</div>
-        <div class="field-content"><p>//www.energy.gov/em/articles/department-energy-seeks-partner-private-sector-used-nuclear-fuel-recycling)</p></div>
+<section class="field field-source">
+        <div class="field-label">来源</div>
+        <div class="field-content"><p><a href="https://www.energy.gov/em/articles/department-energy-seeks-partner-private-sector-used-nuclear-fuel-recycling" target="_blank" rel="noopener noreferrer">美国能源部官方发布</a></p></div>
       </section></div>
   </article>
-<article class="story" id="story-3">
+<article class="story" id="tech-story-3">
     <div class="story-topline">
       <span class="story-index">03</span>
       <span class="story-rule"></span>
@@ -511,9 +537,9 @@
         <div class="field-label">这条消息和你并不遥远。环境与材料研究里，大量数据本质上也是图像或准图像</div>
         <div class="field-content"><p>遥感图、显微图、能谱图、形貌图。你现在就应该养成一个意识：未来“会不会做实验”仍然重要，但“会不会把复杂观测数据转成可计算、可评估的表征任务”同样重要。跨考材料时，这种视角会比单纯追模型名字更有竞争力。</p></div>
       </section>
-<section class="field ">
-        <div class="field-label">[GoogleDeepMind官方研究页](https</div>
-        <div class="field-content"><p>//deepmind.google/research/publications/240658/)；<a href="https://arxiv.org/abs/2604.20329" target="_blank" rel="noopener noreferrer">arXiv 预印本</a></p></div>
+<section class="field field-source">
+        <div class="field-label">来源</div>
+        <div class="field-content"><p><a href="https://deepmind.google/research/publications/240658/" target="_blank" rel="noopener noreferrer">GoogleDeepMind官方研究页</a>；<a href="https://arxiv.org/abs/2604.20329" target="_blank" rel="noopener noreferrer">arXiv 预印本</a></p></div>
       </section></div>
   </article>
 <article class="story" id="story-4">
@@ -546,9 +572,9 @@
         <div class="field-label">这条事件对你特别有价值，因为它非常像未来材料方向真正会考、也真正会做的题</div>
         <div class="field-content"><p>催化材料本身重要，但反应器、温场、积碳行为、再生能力、LCA 和 TEA 同样决定成果质量。以后你看催化或电池论文，不能只盯“材料性能”，要同步看工程边界和系统代价。</p></div>
       </section>
-<section class="field ">
-        <div class="field-label">[NatureSustainability原文](https</div>
-        <div class="field-content"><p>//www.nature.com/articles/s41893-026-01812-z)</p></div>
+<section class="field field-source">
+        <div class="field-label">来源</div>
+        <div class="field-content"><p><a href="https://www.nature.com/articles/s41893-026-01812-z" target="_blank" rel="noopener noreferrer">NatureSustainability原文</a></p></div>
       </section></div>
   </article></div>
   </section>
@@ -557,7 +583,7 @@
       <div class="chapter-kicker">Section</div>
       <h2>板块二：环境科学考研学术助力</h2>
     </header>
-    <div class="chapter-stories"><article class="story" id="story-1">
+    <div class="chapter-stories"><article class="story" id="study-story-1">
     <div class="story-topline">
       <span class="story-index">01</span>
       <span class="story-rule"></span>
@@ -587,12 +613,12 @@
         <div class="field-label">如果你未来想跨考材料方向，这篇论文几乎就是范本。你应该重点补四块知识</div>
         <div class="field-content"><p>土壤化学里的盐碱平衡与阳离子交换，材料化学里的层状双氢氧化物与表面反应，碳循环里的 POC/MAOC 分级逻辑，以及环境微生物学里的群落响应。它会直接告诉你，材料不是脱离环境问题独立存在的，而是进入复杂介质后才真正见功夫。</p></div>
       </section>
-<section class="field ">
-        <div class="field-label">[NatureCommunications原文](https</div>
-        <div class="field-content"><p>//www.nature.com/articles/s41467-026-72051-1)</p></div>
+<section class="field field-source">
+        <div class="field-label">来源</div>
+        <div class="field-content"><p><a href="https://www.nature.com/articles/s41467-026-72051-1" target="_blank" rel="noopener noreferrer">NatureCommunications原文</a></p></div>
       </section></div>
   </article>
-<article class="story" id="story-2">
+<article class="story" id="study-story-2">
     <div class="story-topline">
       <span class="story-index">02</span>
       <span class="story-rule"></span>
@@ -622,12 +648,12 @@
         <div class="field-label">对你来说，这篇文章非常适合拿来补材料考研的“底层语言”。请重点掌握化学势、电荷传输、部分电导、界面稳定性、缺陷化学这些概念。它还提醒你一个很现实的事</div>
         <div class="field-content"><p>以后看电池论文，不要只盯首圈容量和循环图，储存稳定性、静置损失和测量方法同样是判断论文成色的关键。</p></div>
       </section>
-<section class="field ">
-        <div class="field-label">[NatureEnergy原文](https</div>
-        <div class="field-content"><p>//www.nature.com/articles/s41560-026-02038-1)</p></div>
+<section class="field field-source">
+        <div class="field-label">来源</div>
+        <div class="field-content"><p><a href="https://www.nature.com/articles/s41560-026-02038-1" target="_blank" rel="noopener noreferrer">NatureEnergy原文</a></p></div>
       </section></div>
   </article>
-<article class="story" id="story-3">
+<article class="story" id="study-story-3">
     <div class="story-topline">
       <span class="story-index">03</span>
       <span class="story-rule"></span>
@@ -657,9 +683,9 @@
         <div class="field-label">客观判断与不确定性</div>
         <div class="field-content"><p>页面明确说明这是提前开放的未最终排版版本，内容仍可能做编辑层面修订。更大的现实边界在于，钙钛矿器件长期户外稳定性、含铅体系的环境风险、组件封装和大面积一致性依旧没有被这篇论文一次性解决。</p></div>
       </section>
-<section class="field ">
-        <div class="field-label">[NatureCommunications原文](https</div>
-        <div class="field-content"><p>//www.nature.com/articles/s41467-026-72159-4)</p></div>
+<section class="field field-source">
+        <div class="field-label">来源</div>
+        <div class="field-content"><p><a href="https://www.nature.com/articles/s41467-026-72159-4" target="_blank" rel="noopener noreferrer">NatureCommunications原文</a></p></div>
       </section></div>
   </article></div>
   </section>
@@ -687,8 +713,9 @@
           <div class="chapter-kicker">Archive</div>
           <h2>历史归档</h2>
         </header>
-        <ul><li><a href="2026-04-23.html">每日前沿摘要 2026-04-23</a></li>
-<li><a href="2026-04-22.html">每日前沿摘要 2026-04-22</a></li>
+        <ul><li><a href="2026-04-24.html">每日前沿摘要 2026-04-24</a></li>
+<li><a href="2026-04-23.html">每日前沿摘要 2026-04-23</a></li>
+<li><a href="2026-04-22.html" aria-current="page">每日前沿摘要 2026-04-22</a></li>
 <li><a href="2026-04-21.html">每日前沿摘要 2026-04-21</a></li>
 <li><a href="2026-04-20.html">每日前沿摘要 2026-04-20</a></li></ul>
       </section>

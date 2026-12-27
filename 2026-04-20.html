@@ -3,31 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="description" content="每日前沿摘要聚焦 Gemini Robotics-ER、Artemis III、超快显微术、光子器件逆向设计，以及大气 CO2、分离膜和废催化剂资源回收等科技与环境议题。">
+  <meta name="theme-color" content="#0f6d66">
+  <link rel="canonical" href="2026-04-20.html">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="每日前沿摘要 2026-04-20">
+  <meta property="og:description" content="每日前沿摘要聚焦 Gemini Robotics-ER、Artemis III、超快显微术、光子器件逆向设计，以及大气 CO2、分离膜和废催化剂资源回收等科技与环境议题。">
+  <meta property="og:url" content="2026-04-20.html">
   <title>每日前沿摘要 2026-04-20</title>
   <style>
     @font-face {
       font-family: "Brief Sans";
-      src:
-        url("./fonts/noto-sans-sc-700.woff2") format("woff2"),
-        url("./fonts/noto-sans-sc-700.woff") format("woff");
+      src: url("./fonts/noto-sans-sc-700.woff2") format("woff2");
       font-weight: 700;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
       font-family: "Brief Serif";
-      src:
-        url("./fonts/noto-serif-sc-400.woff2") format("woff2"),
-        url("./fonts/noto-serif-sc-400.woff") format("woff");
+      src: url("./fonts/noto-serif-sc-400.woff2") format("woff2");
       font-weight: 400;
       font-style: normal;
       font-display: swap;
     }
     @font-face {
       font-family: "Brief Serif";
-      src:
-        url("./fonts/noto-serif-sc-600.woff2") format("woff2"),
-        url("./fonts/noto-serif-sc-600.woff") format("woff");
+      src: url("./fonts/noto-serif-sc-600.woff2") format("woff2");
       font-weight: 600;
       font-style: normal;
       font-display: swap;
@@ -49,6 +51,29 @@
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+    .skip-link {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      z-index: 100;
+      transform: translateY(-200%);
+      padding: 8px 12px;
+      border-radius: 8px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-ui);
+      font-weight: 600;
+    }
+    .skip-link:focus-visible {
+      transform: translateY(0);
+    }
     body {
       margin: 0;
       color: var(--ink);
@@ -385,6 +410,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">跳转到主要内容</a>
   <div class="page">
     <header class="hero">
       <div class="eyebrow">Daily Frontier Brief</div>
@@ -397,7 +423,7 @@
       <a href="#今日重点">今日重点</a><a href="#memory">最值得记住的3点</a><a href="#advice">学习路径建议</a>
     </nav>
 
-    <main class="sheet">
+    <main class="sheet" id="main-content" tabindex="-1">
       <section class="section" id="overview">
         <header class="section-head">
           <div class="chapter-kicker">Overview</div>
@@ -419,27 +445,27 @@
     <h3>Google DeepMind 在 4 月 20 日正式补充披露 Gemini Robotics-ER 1.6 模型卡</h3>
     <div class="story-body"><section class="field ">
         <div class="field-label">发生了什么</div>
-        <div class="field-content"><p>** Google DeepMind 在 2026 年 4 月 20 日公开了 <code>Gemini Robotics-ER 1.6</code> 的模型卡，重点不是“再发一次新品”，而是正式补充了训练、用途边界和安全限制等关键信息。</p></div>
+        <div class="field-content"><p> Google DeepMind 在 2026 年 4 月 20 日公开了 <code>Gemini Robotics-ER 1.6</code> 的模型卡，重点不是“再发一次新品”，而是正式补充了训练、用途边界和安全限制等关键信息。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">核心事实</div>
-        <div class="field-content"><p>** 模型卡写明，这个模型基于 <code>Gemini 3.0</code> 家族，训练时使用了 Gemini 3.0 训练数据和额外的 embodied reasoning（具身推理）任务数据；它主打视觉/空间理解、任务规划和任务成功判定；官方同时明确写出不应用于医疗、交通等安全关键场景。模型卡还强调其在对抗性空间推理和物理安全约束上，相比前代有改进。</p></div>
+        <div class="field-content"><p> 模型卡写明，这个模型基于 <code>Gemini 3.0</code> 家族，训练时使用了 Gemini 3.0 训练数据和额外的 embodied reasoning（具身推理）任务数据；它主打视觉/空间理解、任务规划和任务成功判定；官方同时明确写出不应用于医疗、交通等安全关键场景。模型卡还强调其在对抗性空间推理和物理安全约束上，相比前代有改进。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">为什么重要</div>
-        <div class="field-content"><p>** 这说明“机器人 AI”正在从演示视频走向更像工程产品的阶段。真正有用的不是一句“它更聪明了”，而是原始发布方开始把“能做什么、不能做什么、风险在哪”写出来。对未来实验室自动化、工业巡检、机器人读表/判定异常，这比单纯炫技更关键。</p></div>
+        <div class="field-content"><p> 这说明“机器人 AI”正在从演示视频走向更像工程产品的阶段。真正有用的不是一句“它更聪明了”，而是原始发布方开始把“能做什么、不能做什么、风险在哪”写出来。对未来实验室自动化、工业巡检、机器人读表/判定异常，这比单纯炫技更关键。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">对这位读者有什么帮助或启发</div>
-        <div class="field-content"><p>** 如果你以后往材料方向走，迟早会碰到自动化实验、机器人操作、智能表征平台。今天这条最值得学的不是某个 benchmark，而是一个习惯：看 AI 工具，先看边界条件，再看能力。实验室里最危险的，往往不是模型“不强”，而是把它用到了不该用的位置。</p></div>
+        <div class="field-content"><p> 如果你以后往材料方向走，迟早会碰到自动化实验、机器人操作、智能表征平台。今天这条最值得学的不是某个 benchmark，而是一个习惯：看 AI 工具，先看边界条件，再看能力。实验室里最危险的，往往不是模型“不强”，而是把它用到了不该用的位置。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">你的客观判断与不确定性</div>
-        <div class="field-content"><p><strong> 这条在 4 月 20 日真正新增的价值，主要是“正式披露模型卡”，不是首发模型本身。模型的发布博文在 </strong>2026 年 4 月 14 日** 已出现，所以今天更像治理与透明度进展，而不是纯技术突发。性能说法仍主要来自官方自测，缺少独立第三方复现。</p></div>
+        <div class="field-content"><p><strong> 这条在 4 月 20 日真正新增的价值，主要是“正式披露模型卡”，不是首发模型本身。模型的发布博文在 </strong>2026 年 4 月 14 日 已出现，所以今天更像治理与透明度进展，而不是纯技术突发。性能说法仍主要来自官方自测，缺少独立第三方复现。</p></div>
       </section>
 <section class="field field-source">
         <div class="field-label">来源</div>
-        <div class="field-content"><p>** <a href="https://deepmind.google/models/model-cards/gemini-robotics-er-1-6/" target="_blank" rel="noopener noreferrer">Gemini Robotics-ER 1.6 模型卡</a>，<a href="https://deepmind.google/blog/gemini-robotics-er-1-6/" target="_blank" rel="noopener noreferrer">4 月 14 日发布博文，作为补充背景</a></p></div>
+        <div class="field-content"><p> <a href="https://deepmind.google/models/model-cards/gemini-robotics-er-1-6/" target="_blank" rel="noopener noreferrer">Gemini Robotics-ER 1.6 模型卡</a>，<a href="https://deepmind.google/blog/gemini-robotics-er-1-6/" target="_blank" rel="noopener noreferrer">4 月 14 日发布博文，作为补充背景</a></p></div>
       </section></div>
   </article>
 <article class="story" id="story-2">
@@ -450,27 +476,27 @@
     <h3>NASA 推出 Artemis III 登月任务火箭核心级转运节点</h3>
     <div class="story-body"><section class="field ">
         <div class="field-label">发生了什么</div>
-        <div class="field-content"><p>** NASA 在 4 月 20 日发布新闻稿，宣布用于 <code>Artemis III</code> 的 <code>SLS</code> 火箭核心级已从新奥尔良的 Michoud 装配设施转运上船，准备送往佛罗里达进行后续总装。</p></div>
+        <div class="field-content"><p> NASA 在 4 月 20 日发布新闻稿，宣布用于 <code>Artemis III</code> 的 <code>SLS</code> 火箭核心级已从新奥尔良的 Michoud 装配设施转运上船，准备送往佛罗里达进行后续总装。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">核心事实</div>
-        <div class="field-content"><p>** NASA 写明，这一核心级是未来整枚火箭中最大的主体部分；完成后的核心级高 <code>212 英尺</code>，两大推进剂贮箱合计可容纳超过 <code>733,000 加仑</code> 超低温推进剂，4 台 <code>RS-25</code> 发动机工作时可提供超过 <code>200 万磅</code> 推力。NASA 将其描述为通往 2027 年 Artemis III 载人登月任务的关键工程节点。</p></div>
+        <div class="field-content"><p> NASA 写明，这一核心级是未来整枚火箭中最大的主体部分；完成后的核心级高 <code>212 英尺</code>，两大推进剂贮箱合计可容纳超过 <code>733,000 加仑</code> 超低温推进剂，4 台 <code>RS-25</code> 发动机工作时可提供超过 <code>200 万磅</code> 推力。NASA 将其描述为通往 2027 年 Artemis III 载人登月任务的关键工程节点。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">为什么重要</div>
-        <div class="field-content"><p>** 大型科技工程的真实进度，常常不是“发射那一刻”，而是这种看起来不浪漫、但极其关键的制造与集成节点。它反映的不只是航天，还包括低温结构、焊接、运输、可靠性工程和供应链协同。</p></div>
+        <div class="field-content"><p> 大型科技工程的真实进度，常常不是“发射那一刻”，而是这种看起来不浪漫、但极其关键的制造与集成节点。它反映的不只是航天，还包括低温结构、焊接、运输、可靠性工程和供应链协同。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">对这位读者有什么帮助或启发</div>
-        <div class="field-content"><p>** 这条很适合你从“环境科学视角”向“材料/工程视角”过渡。你会看到：一个重大任务的成败，并不只由最前沿理论决定，还取决于材料在极端温度、载荷、密封、振动和长期制造中的可控性。材料学常常不是舞台中央最亮的角色，但它经常是决定项目能不能起飞的地基。</p></div>
+        <div class="field-content"><p> 这条很适合你从“环境科学视角”向“材料/工程视角”过渡。你会看到：一个重大任务的成败，并不只由最前沿理论决定，还取决于材料在极端温度、载荷、密封、振动和长期制造中的可控性。材料学常常不是舞台中央最亮的角色，但它经常是决定项目能不能起飞的地基。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">你的客观判断与不确定性</div>
-        <div class="field-content"><p>** 这是明确的官方工程节点，不等于任务风险已经消失，更不等于发射时程完全锁定。NASA 页面标注的是 <code>Apr 20, 2026</code>，但未公开更细小时，所以按官网日期计入当天，小时级换算存在轻微不确定性。</p></div>
+        <div class="field-content"><p> 这是明确的官方工程节点，不等于任务风险已经消失，更不等于发射时程完全锁定。NASA 页面标注的是 <code>Apr 20, 2026</code>，但未公开更细小时，所以按官网日期计入当天，小时级换算存在轻微不确定性。</p></div>
       </section>
 <section class="field field-source">
         <div class="field-label">来源</div>
-        <div class="field-content"><p>** <a href="https://www.nasa.gov/news-release/nasa-rolls-out-artemis-iii-moon-rocket-core-stage/" target="_blank" rel="noopener noreferrer">NASA 官方新闻稿</a></p></div>
+        <div class="field-content"><p> <a href="https://www.nasa.gov/news-release/nasa-rolls-out-artemis-iii-moon-rocket-core-stage/" target="_blank" rel="noopener noreferrer">NASA 官方新闻稿</a></p></div>
       </section></div>
   </article>
 <article class="story" id="story-3">
@@ -481,27 +507,27 @@
     <h3>《Nature Materials》发布超快极紫外显微术：直接看见超快退磁中的磁畴边界</h3>
     <div class="story-body"><section class="field ">
         <div class="field-label">发生了什么</div>
-        <div class="field-content"><p>** <code>Nature Materials</code> 于 4 月 20 日上线一篇方法型论文，展示了飞秒极紫外显微术如何直接拍到超快退磁过程中的磁畴和畴壁。</p></div>
+        <div class="field-content"><p> <code>Nature Materials</code> 于 4 月 20 日上线一篇方法型论文，展示了飞秒极紫外显微术如何直接拍到超快退磁过程中的磁畴和畴壁。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">核心事实</div>
-        <div class="field-content"><p>** 论文给出的关键指标很硬：实现了 <code>13.5 nm</code> 量级的亚波长空间分辨率，并能在飞秒时间尺度上观测；作者称，在实验精度优于 <code>2 nm</code> 的条件下，磁畴壁的位置和宽度在达到不可逆翻转前基本不变，直到退磁程度达到 <code>50%-80%</code>。这意味着过去一些仅靠衍射信号推断的“畴壁明显展宽/位移”图景，需要被重新审视。</p></div>
+        <div class="field-content"><p> 论文给出的关键指标很硬：实现了 <code>13.5 nm</code> 量级的亚波长空间分辨率，并能在飞秒时间尺度上观测；作者称，在实验精度优于 <code>2 nm</code> 的条件下，磁畴壁的位置和宽度在达到不可逆翻转前基本不变，直到退磁程度达到 <code>50%-80%</code>。这意味着过去一些仅靠衍射信号推断的“畴壁明显展宽/位移”图景，需要被重新审视。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">为什么重要</div>
-        <div class="field-content"><p>** 这类工作最值钱的地方，是它把“猜测发生了什么”变成“真正看见发生了什么”。对自旋电子学、磁存储、量子材料来说，测量工具的升级，往往比某个单点性能提升更能改变整个领域。</p></div>
+        <div class="field-content"><p> 这类工作最值钱的地方，是它把“猜测发生了什么”变成“真正看见发生了什么”。对自旋电子学、磁存储、量子材料来说，测量工具的升级，往往比某个单点性能提升更能改变整个领域。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">对这位读者有什么帮助或启发</div>
-        <div class="field-content"><p>** 你如果以后转材料，千万别只盯材料配方。很多真正拉开差距的研究者，是先掌握“能不能把过程测清楚”。这篇论文就是典型例子：不是先说“我造出了更好的器件”，而是先把观察能力推到新极限。</p></div>
+        <div class="field-content"><p> 你如果以后转材料，千万别只盯材料配方。很多真正拉开差距的研究者，是先掌握“能不能把过程测清楚”。这篇论文就是典型例子：不是先说“我造出了更好的器件”，而是先把观察能力推到新极限。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">你的客观判断与不确定性</div>
-        <div class="field-content"><p>** 这是高质量方法论文，但目前验证对象主要还是特定磁性薄膜体系，不能直接推广到所有磁性材料和器件工况。它更像“打开一扇更清楚的窗”，不是马上给出所有答案。</p></div>
+        <div class="field-content"><p> 这是高质量方法论文，但目前验证对象主要还是特定磁性薄膜体系，不能直接推广到所有磁性材料和器件工况。它更像“打开一扇更清楚的窗”，不是马上给出所有答案。</p></div>
       </section>
 <section class="field field-source">
         <div class="field-label">来源</div>
-        <div class="field-content"><p>** <a href="https://www.nature.com/articles/s41563-026-02583-w" target="_blank" rel="noopener noreferrer">Nature Materials 论文</a></p></div>
+        <div class="field-content"><p> <a href="https://www.nature.com/articles/s41563-026-02583-w" target="_blank" rel="noopener noreferrer">Nature Materials 论文</a></p></div>
       </section></div>
   </article>
 <article class="story" id="story-4">
@@ -512,27 +538,27 @@
     <h3>《Nature Reviews Materials》给出一张很值得学生保存的路线图：光子器件“逆向设计”正在走向可制造</h3>
     <div class="story-body"><section class="field ">
         <div class="field-label">发生了什么</div>
-        <div class="field-content"><p>** <code>Nature Reviews Materials</code> 在 4 月 20 日发表综述，系统梳理了可扩展光子系统的逆向设计。</p></div>
+        <div class="field-content"><p> <code>Nature Reviews Materials</code> 在 4 月 20 日发表综述，系统梳理了可扩展光子系统的逆向设计。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">核心事实</div>
-        <div class="field-content"><p>** 综述明确聚焦几个方向：大尺度三维光子逆向设计、从学术原型走向商业 foundry（代工线）的翻译、不同材料体系/波段/光学效应中的适配，以及量子系统中的逆向设计。它的核心逻辑很像“先写答案，再让算法反推结构”，而不是靠人一遍遍试错。</p></div>
+        <div class="field-content"><p> 综述明确聚焦几个方向：大尺度三维光子逆向设计、从学术原型走向商业 foundry（代工线）的翻译、不同材料体系/波段/光学效应中的适配，以及量子系统中的逆向设计。它的核心逻辑很像“先写答案，再让算法反推结构”，而不是靠人一遍遍试错。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">为什么重要</div>
-        <div class="field-content"><p>** 这不只是光子学的事。逆向设计背后的思想，正在从光学器件扩散到催化、能源材料、微结构材料、先进制造。它代表一种研究范式变化：把“设计空间太大，人脑试不过来”的问题，交给优化和计算框架处理。</p></div>
+        <div class="field-content"><p> 这不只是光子学的事。逆向设计背后的思想，正在从光学器件扩散到催化、能源材料、微结构材料、先进制造。它代表一种研究范式变化：把“设计空间太大，人脑试不过来”的问题，交给优化和计算框架处理。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">对这位读者有什么帮助或启发</div>
-        <div class="field-content"><p>** 这条对你特别有价值，因为它正好卡在“环境/材料/计算”交界处。你以后无论做膜材料、催化剂还是结构材料，都会越来越常见这种思路：目标性能先给定，再反推材料组成、微结构和工艺窗口。建议你把“逆向设计、可制造约束、表征反馈”这三个词记住。</p></div>
+        <div class="field-content"><p> 这条对你特别有价值，因为它正好卡在“环境/材料/计算”交界处。你以后无论做膜材料、催化剂还是结构材料，都会越来越常见这种思路：目标性能先给定，再反推材料组成、微结构和工艺窗口。建议你把“逆向设计、可制造约束、表征反馈”这三个词记住。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">你的客观判断与不确定性</div>
-        <div class="field-content"><p>** 这是综述，不是单一实验突破。它的价值在于帮你看清研究路线，而不是证明某一具体器件已经大规模落地。换句话说，它更像地图，不是终点。</p></div>
+        <div class="field-content"><p> 这是综述，不是单一实验突破。它的价值在于帮你看清研究路线，而不是证明某一具体器件已经大规模落地。换句话说，它更像地图，不是终点。</p></div>
       </section>
 <section class="field field-source">
         <div class="field-label">来源</div>
-        <div class="field-content"><p>** <a href="https://www.nature.com/articles/s41578-026-00915-5" target="_blank" rel="noopener noreferrer">Nature Reviews Materials 综述</a></p></div>
+        <div class="field-content"><p> <a href="https://www.nature.com/articles/s41578-026-00915-5" target="_blank" rel="noopener noreferrer">Nature Reviews Materials 综述</a></p></div>
       </section></div>
   </article>
 <article class="story" id="story-5">
@@ -543,27 +569,27 @@
     <h3>《Nature Communications》指出：2024 年创纪录的大气 CO2 增长，关键推手可能不只是排放，还包括陆地生态系统“呼吸变强”</h3>
     <div class="story-body"><section class="field ">
         <div class="field-label">发生了什么</div>
-        <div class="field-content"><p>** <code>Nature Communications</code> 4 月 20 日上线的一篇论文，试图解释为什么 2024 年大气 CO2 增长率异常高。</p></div>
+        <div class="field-content"><p> <code>Nature Communications</code> 4 月 20 日上线的一篇论文，试图解释为什么 2024 年大气 CO2 增长率异常高。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">核心事实</div>
-        <div class="field-content"><p>** 论文摘要写得很直接：<code>2024</code> 年全球大气 <code>CO2</code> 增长率达到 <code>3.73 ppm/yr</code>，高于 2015/16 厄尔尼诺时期的前纪录。作者结合卫星反演、总初级生产力和火排放估计后认为，主因是陆地碳汇明显减弱，而其中主导因素是总生态系统呼吸显著上升，主要发生在草地和灌丛地带，并与 2024 年“复合的高温-湿润条件”有关。</p></div>
+        <div class="field-content"><p> 论文摘要写得很直接：<code>2024</code> 年全球大气 <code>CO2</code> 增长率达到 <code>3.73 ppm/yr</code>，高于 2015/16 厄尔尼诺时期的前纪录。作者结合卫星反演、总初级生产力和火排放估计后认为，主因是陆地碳汇明显减弱，而其中主导因素是总生态系统呼吸显著上升，主要发生在草地和灌丛地带，并与 2024 年“复合的高温-湿润条件”有关。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">为什么重要</div>
-        <div class="field-content"><p>** 这条很关键，因为它提醒我们：气候变化不能只盯“人类排了多少”，还要盯“地球系统本来帮我们吸走的那部分，还稳不稳”。如果陆地从缓冲器变成更强的“呼碳器”，那就是典型正反馈。</p></div>
+        <div class="field-content"><p> 这条很关键，因为它提醒我们：气候变化不能只盯“人类排了多少”，还要盯“地球系统本来帮我们吸走的那部分，还稳不稳”。如果陆地从缓冲器变成更强的“呼碳器”，那就是典型正反馈。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">对这位读者有什么帮助或启发</div>
-        <div class="field-content"><p>** 你学环境出身，这条会帮你把“碳中和”看得更立体。以后读气候或环境论文，不要只看排放清单，还要看碳汇、生态呼吸、遥感反演、极端天气复合事件。这些过程知识，对跨到材料也有帮助，因为很多能源材料研究最终都要放回整个碳循环里评估。</p></div>
+        <div class="field-content"><p> 你学环境出身，这条会帮你把“碳中和”看得更立体。以后读气候或环境论文，不要只看排放清单，还要看碳汇、生态呼吸、遥感反演、极端天气复合事件。这些过程知识，对跨到材料也有帮助，因为很多能源材料研究最终都要放回整个碳循环里评估。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">你的客观判断与不确定性</div>
-        <div class="field-content"><p>** 这篇文章页面明确写着它是“未经最终编辑的早期版本”，所以结论仍可能在正式定稿时做细节修订。另外，这类归因本身依赖多源数据和模型融合，方向上很有分量，但区域机制和未来外推仍会继续被讨论。</p></div>
+        <div class="field-content"><p> 这篇文章页面明确写着它是“未经最终编辑的早期版本”，所以结论仍可能在正式定稿时做细节修订。另外，这类归因本身依赖多源数据和模型融合，方向上很有分量，但区域机制和未来外推仍会继续被讨论。</p></div>
       </section>
 <section class="field field-source">
         <div class="field-label">来源</div>
-        <div class="field-content"><p>** <a href="https://www.nature.com/articles/s41467-026-72189-y" target="_blank" rel="noopener noreferrer">Nature Communications 论文</a></p></div>
+        <div class="field-content"><p> <a href="https://www.nature.com/articles/s41467-026-72189-y" target="_blank" rel="noopener noreferrer">Nature Communications 论文</a></p></div>
       </section></div>
   </article>
 <article class="story" id="story-6">
@@ -574,27 +600,27 @@
     <h3><code>npj Clean Water</code>：木材也可以被做成“抓锂、抓铁”的分离膜</h3>
     <div class="story-body"><section class="field ">
         <div class="field-label">发生了什么</div>
-        <div class="field-content"><p>** <code>npj Clean Water</code> 在 4 月 20 日发表了一篇很有“材料+环境”味道的论文：把云杉木材做成羧化膜，用来从水溶液里选择性捕获并回收金属离子。</p></div>
+        <div class="field-content"><p> <code>npj Clean Water</code> 在 4 月 20 日发表了一篇很有“材料+环境”味道的论文：把云杉木材做成羧化膜，用来从水溶液里选择性捕获并回收金属离子。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">核心事实</div>
-        <div class="field-content"><p>** 作者对云杉木膜做了酸酐酯化改性，得到可用于离子交换过滤的木基膜；其中 <code>MA</code> 改性膜对 <code>Li+</code> 的去除率接近 <code>99.9%</code>，而且三轮再生后仍比较稳定；对 <code>Fe3+</code> 的去除效率约 <code>72%</code>。论文特别强调，木材原本的定向微通道结构被保留下来，因此可以做重力驱动过滤。</p></div>
+        <div class="field-content"><p> 作者对云杉木膜做了酸酐酯化改性，得到可用于离子交换过滤的木基膜；其中 <code>MA</code> 改性膜对 <code>Li+</code> 的去除率接近 <code>99.9%</code>，而且三轮再生后仍比较稳定；对 <code>Fe3+</code> 的去除效率约 <code>72%</code>。论文特别强调，木材原本的定向微通道结构被保留下来，因此可以做重力驱动过滤。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">为什么重要</div>
-        <div class="field-content"><p>** 这条很像未来可持续制造的一条缩影：不是一味追求“更强的合成高分子”，而是问能不能用天然结构材料，加少量化学改造，换来足够好的分离性能。这和临界矿物回收、低能耗水处理、绿色膜技术都直接相连。</p></div>
+        <div class="field-content"><p> 这条很像未来可持续制造的一条缩影：不是一味追求“更强的合成高分子”，而是问能不能用天然结构材料，加少量化学改造，换来足够好的分离性能。这和临界矿物回收、低能耗水处理、绿色膜技术都直接相连。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">对这位读者有什么帮助或启发</div>
-        <div class="field-content"><p>** 这可能是今天最贴近你未来交叉方向的一条。它把材料科学里最核心的三件事放在一起了：结构、化学功能团、性能。你以后如果跨考材料，看到“木头”不要觉得离高端材料远，真正的材料学训练，恰恰是学会从天然材料中读出结构优势，再通过化学改造把它变成工程功能。</p></div>
+        <div class="field-content"><p> 这可能是今天最贴近你未来交叉方向的一条。它把材料科学里最核心的三件事放在一起了：结构、化学功能团、性能。你以后如果跨考材料，看到“木头”不要觉得离高端材料远，真正的材料学训练，恰恰是学会从天然材料中读出结构优势，再通过化学改造把它变成工程功能。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">你的客观判断与不确定性</div>
-        <div class="field-content"><p>** 论文很有意思，但目前仍是实验室尺度、相对简化的水体系测试。真正进入复杂卤水、工业废液或长期运行场景后，抗污染、机械稳定性、成本和放大制造都会是硬问题。</p></div>
+        <div class="field-content"><p> 论文很有意思，但目前仍是实验室尺度、相对简化的水体系测试。真正进入复杂卤水、工业废液或长期运行场景后，抗污染、机械稳定性、成本和放大制造都会是硬问题。</p></div>
       </section>
 <section class="field field-source">
         <div class="field-label">来源</div>
-        <div class="field-content"><p>** <a href="https://www.nature.com/articles/s41545-026-00577-4" target="_blank" rel="noopener noreferrer">npj Clean Water 论文</a></p></div>
+        <div class="field-content"><p> <a href="https://www.nature.com/articles/s41545-026-00577-4" target="_blank" rel="noopener noreferrer">npj Clean Water 论文</a></p></div>
       </section></div>
   </article>
 <article class="story" id="story-7">
@@ -605,27 +631,27 @@
     <h3><code>Scientific Reports</code>：危险废催化剂里的钒，正在被重新看作可回收资源</h3>
     <div class="story-body"><section class="field ">
         <div class="field-label">发生了什么</div>
-        <div class="field-content"><p>** <code>Scientific Reports</code> 于 4 月 20 日发表了一项关于废钒催化剂回收的研究，聚焦硫酸生产过程产生的含钒废催化剂。</p></div>
+        <div class="field-content"><p> <code>Scientific Reports</code> 于 4 月 20 日发表了一项关于废钒催化剂回收的研究，聚焦硫酸生产过程产生的含钒废催化剂。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">核心事实</div>
-        <div class="field-content"><p>** 论文指出，这类废催化剂含有约 <code>4.66%</code> 的 <code>V2O5</code>。作者测试了酒石酸、草酸、乙酸和柠檬酸等浸出体系；在 <code>1 M</code> 柠檬酸、<code>70°C</code>、<code>120 min</code>、固液比 <code>2%</code> 的条件下，钒回收率达到 <code>95%</code>。</p></div>
+        <div class="field-content"><p> 论文指出，这类废催化剂含有约 <code>4.66%</code> 的 <code>V2O5</code>。作者测试了酒石酸、草酸、乙酸和柠檬酸等浸出体系；在 <code>1 M</code> 柠檬酸、<code>70°C</code>、<code>120 min</code>、固液比 <code>2%</code> 的条件下，钒回收率达到 <code>95%</code>。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">为什么重要</div>
-        <div class="field-content"><p>** 这条不是最“酷炫”的，但很实在。它代表了循环经济里最难也最关键的一类问题：把危险废物变成二次原料。钒不仅关系到催化，也关系到钢铁和储能体系。资源约束时代，谁能把回收做得干净、稳定、经济，谁就更有产业后劲。</p></div>
+        <div class="field-content"><p> 这条不是最“酷炫”的，但很实在。它代表了循环经济里最难也最关键的一类问题：把危险废物变成二次原料。钒不仅关系到催化，也关系到钢铁和储能体系。资源约束时代，谁能把回收做得干净、稳定、经济，谁就更有产业后劲。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">对这位读者有什么帮助或启发</div>
-        <div class="field-content"><p>** 很多人把环保理解成“末端治理”，但材料与化工真正有力量的地方，常常是“把废物重新变回材料流的一部分”。如果你以后转材料，这种“回收-分离-再制备”的思维会非常重要，尤其在能源材料和关键矿物领域。</p></div>
+        <div class="field-content"><p> 很多人把环保理解成“末端治理”，但材料与化工真正有力量的地方，常常是“把废物重新变回材料流的一部分”。如果你以后转材料，这种“回收-分离-再制备”的思维会非常重要，尤其在能源材料和关键矿物领域。</p></div>
       </section>
 <section class="field ">
         <div class="field-label">你的客观判断与不确定性</div>
-        <div class="field-content"><p>** 这是单篇实验研究，且发表在 <code>Scientific Reports</code>，正规但不是该领域最高门槛期刊。它说明“路线有希望”，还不能直接说明“产业上立刻可用”。杂质体系、连续化、成本核算和副产物处理都还要看。</p></div>
+        <div class="field-content"><p> 这是单篇实验研究，且发表在 <code>Scientific Reports</code>，正规但不是该领域最高门槛期刊。它说明“路线有希望”，还不能直接说明“产业上立刻可用”。杂质体系、连续化、成本核算和副产物处理都还要看。</p></div>
       </section>
 <section class="field field-source">
         <div class="field-label">来源</div>
-        <div class="field-content"><p>** <a href="https://www.nature.com/articles/s41598-026-47112-6" target="_blank" rel="noopener noreferrer">Scientific Reports 论文</a></p></div>
+        <div class="field-content"><p> <a href="https://www.nature.com/articles/s41598-026-47112-6" target="_blank" rel="noopener noreferrer">Scientific Reports 论文</a></p></div>
       </section></div>
   </article></div>
   </section>
@@ -654,7 +680,11 @@
           <div class="chapter-kicker">Archive</div>
           <h2>历史归档</h2>
         </header>
-        <ul><li><a href="2026-04-20.html">每日前沿摘要 2026-04-20</a></li></ul>
+        <ul><li><a href="2026-04-24.html">每日前沿摘要 2026-04-24</a></li>
+<li><a href="2026-04-23.html">每日前沿摘要 2026-04-23</a></li>
+<li><a href="2026-04-22.html">每日前沿摘要 2026-04-22</a></li>
+<li><a href="2026-04-21.html">每日前沿摘要 2026-04-21</a></li>
+<li><a href="2026-04-20.html" aria-current="page">每日前沿摘要 2026-04-20</a></li></ul>
       </section>
     </main>
   </div>
