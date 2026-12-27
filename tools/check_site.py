@@ -15,11 +15,9 @@ from urllib.parse import unquote, urlsplit
 
 ARCHIVE_DATES = tuple(f"2026-04-{day:02d}" for day in range(20, 25))
 ARCHIVE_FILES = tuple(f"{date}.html" for date in ARCHIVE_DATES)
-REDIRECT_TARGET = "2026-04-24.html"
 FONT_URL_RE = re.compile(r"url\(\s*(['\"]?)([^'\")\s]+)\1\s*\)", re.IGNORECASE)
 MARKDOWN_LINK_RE = re.compile(r"\[[^\]]*\]\(https?", re.IGNORECASE)
 PLACEHOLDER_RE = re.compile(r"(?:XXXXXX|PLACEHOLDER|TODO)", re.IGNORECASE)
-REFRESH_RE = re.compile(r"^\s*0\s*;\s*url\s*=\s*(.+?)\s*$", re.IGNORECASE)
 
 
 @dataclass(frozen=True)
@@ -206,36 +204,31 @@ def redirect_errors(root: Path, parsers: Dict[str, SiteParser]) -> List[str]:
     errors: List[str] = []
     for name in ("index.html", "latest.html"):
         path = root / name
+        text = path.read_text(encoding="utf-8") if path.is_file() else ""
+        resolver = root / "latest.js"
+        resolver_text = resolver.read_text(encoding="utf-8") if resolver.is_file() else ""
         parser = parsers.get(name)
         if parser is None:
             errors.append(f"missing redirect page: {name}")
             continue
 
-        refresh_targets = []
-        for meta in parser.meta:
-            if meta.get("http-equiv", "").lower() != "refresh":
-                continue
-            match = REFRESH_RE.match(meta.get("content", ""))
-            if match:
-                refresh_targets.append(match.group(1).strip(" '\""))
-        if REDIRECT_TARGET not in {
-            Path(unquote(urlsplit(target).path)).name for target in refresh_targets
-        }:
-            errors.append(f"{name}: missing meta refresh 0 redirect to {REDIRECT_TARGET}")
-
-        canonical_targets = []
         clickable_targets = []
         for link in parser.links:
             parsed = urlsplit(link.href)
             target_name = Path(unquote(parsed.path)).name
-            if "canonical" in link.rel.lower().split():
-                canonical_targets.append(target_name)
             if link.is_anchor and not is_external_href(link.href):
                 clickable_targets.append(target_name)
-        if REDIRECT_TARGET not in canonical_targets:
-            errors.append(f"{name}: missing canonical link to {REDIRECT_TARGET}")
-        if REDIRECT_TARGET not in clickable_targets:
-            errors.append(f"{name}: missing clickable link to {REDIRECT_TARGET}")
+
+        if '<script src="latest.js" defer></script>' not in text:
+            errors.append(f"{name}: missing latest archive resolver script")
+        if "fetch('archive.html'" not in resolver_text:
+            errors.append("latest.js: must resolve the latest date from archive.html")
+        if "data-latest-link" not in text or "data-latest-status" not in text:
+            errors.append(f"{name}: missing latest resolver status/link hooks")
+        if "archive.html" not in clickable_targets:
+            errors.append(f"{name}: missing archive fallback link")
+        if any(meta.get("http-equiv", "").lower() == "refresh" for meta in parser.meta):
+            errors.append(f"{name}: must not hardcode a stale meta refresh target")
 
         if parser.tags["article"] or parser.tags["section"]:
             errors.append(f"{name}: contains article/section content instead of a stub")
